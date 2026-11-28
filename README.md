@@ -2,7 +2,7 @@
 
 A [quickshell](https://quickshell.outfoxxed.me) theme for my [rice](https://github.com/ForeverAlkash/rice) — a Prism fork (Hyprland shell) with a JSON theme engine.
 
-Soft pastel: flat opaque rounded panels, a lavender→blue→mauve gradient, the official Catppuccin Mocha palette verbatim. No wallpaper dependency — the shell looks identical on any background.
+Soft pastel: flat opaque rounded panels, a lavender→blue→mauve gradient, the official Catppuccin Mocha palette verbatim. It restyles Hyprland's windows to match: 8 px rounding, a mauve active border. No wallpaper dependency — the shell looks identical on any background.
 
 | | |
 |---|---|
